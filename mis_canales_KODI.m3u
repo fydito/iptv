@@ -22,14 +22,6 @@
 #EXTGRP:Canales de aire
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8|User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2013%3B%20Pixel%207%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20como%20Gecko%29%20Chrome%2F112.0.0.0%20Mobile%20Safari%2F537.36
 
-#EXTINF:-1 group-title="Canales de aire",Bravo TV
-#EXTGRP:Canales de aire
-https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8?did=b2201035844768f58630b7eef&checkedby:iptvcat.com
-
-#EXTINF:-1 group-title="Canales de aire",Bravo TV - Alternativo 1
-#EXTGRP:Canales de aire
-https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="Canales de aire",El Nueve
 #EXTGRP:Canales de aire
 https://octubre-live.cdn.vustreams.com/live/channel09/live.isml/live.m3u8?PlaylistM3UCL
@@ -44,7 +36,7 @@ https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/chunks.m3u8?ch
 
 #EXTINF:-1 group-title="Canales de aire",Telefe
 #EXTGRP:Canales de aire
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+http://200.115.120.1:8000/play/ca016/index.m3u8
 
 
 # ============================================================
@@ -57,7 +49,7 @@ https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
 #EXTINF:-1 group-title="Noticias",A24
 #EXTGRP:Noticias
-https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true|User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2013%3B%20Pixel%207%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20como%20Gecko%29%20Chrome%2F112.0.0.0%20Mobile%20Safari%2F537.36
+https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 
 #EXTINF:-1 group-title="Noticias",Canal 26
 #EXTGRP:Noticias
@@ -163,7 +155,7 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8|Referer=https
 
 #EXTINF:-1 group-title="Películas",Cinecanal
 #EXTGRP:Películas
-http://181.78.79.131:8000/play/a0pp
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 
 #EXTINF:-1 group-title="Películas",HBO Xtreme
 #EXTGRP:Películas
@@ -640,7 +632,7 @@ http://181.78.79.131:8000/play/a0s8
 
 #EXTINF:-1 group-title="Deportes",ESPN Premium
 #EXTGRP:Deportes
-http://181.78.79.131:8000/play/a0r2
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
 #EXTINF:-1 group-title="Deportes",TNT Sports
 #EXTGRP:Deportes
